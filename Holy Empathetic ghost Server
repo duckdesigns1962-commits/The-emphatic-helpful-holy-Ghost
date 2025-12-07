@@ -1,0 +1,3 @@
+git remote add origin https://github.com/duckdesigns1962-commits/The-emphatic-helpful-holy-Ghost.git
+git branch -M main
+git push -u origin main;
